@@ -1,0 +1,4 @@
+todoist-api-python>=2.1.0
+click>=8.0.0
+python-dotenv>=1.0.0
+rich>=13.0.0

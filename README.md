@@ -1,5 +1,7 @@
 # Hyperfocusist
 
+> **Universe:** 2-Impact · **Space:** Specific Projects
+
 A Todoist extension that adds **Hyperfocus** attributes to your tasks for enhanced prioritization using an Eisenhower-matrix inspired system with more granularity.
 
 ## Features
